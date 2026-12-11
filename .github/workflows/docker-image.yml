@@ -39,7 +39,7 @@ jobs:
     strategy:
       matrix:
         python_image_tag: ["3.11-slim", "3.12-slim", "3.13-slim", "3.14-slim", "3.15-slim"]
-        poetry_version: ["1.8.5", "2.5.2"]
+        poetry_version: ["1.8.5", "2.5.3"]
 
     steps:
     - uses: actions/checkout@v3
